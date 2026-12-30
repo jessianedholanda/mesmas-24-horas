@@ -17,12 +17,18 @@ todos s2  Nordeste      M   58.6±0.8 n=4005   H   50.5±0.7 n=6943   dif +8.1±
 todos s2  Sudeste       M   59.1±0.8 n=8066   H   51.4±0.5 n=11229  dif +7.7±0.7
 todos s2  Sul           M   59.3±0.6 n=6870   H   52.1±0.6 n=8116   dif +7.2±0.7
 todos s2  Centro-Oeste  M   57.5±1.1 n=3033   H   50.6±0.6 n=4558   dif +6.9±1.1
-todos s3  Brasil        M 60.4 H 55.0
-todos s3  Norte         M   56.5±1.6 n=1645   H   52.4±1.0 n=2563   dif +4.1±1.5
-todos s3  Nordeste      M   59.6±1.4 n=2753   H   52.7±0.9 n=3702   dif +6.9±1.4
-todos s3  Sudeste       M   60.7±1.0 n=5223   H   55.3±0.6 n=8600   dif +5.4±0.8
-todos s3  Sul           M   61.5±0.8 n=4163   H   56.2±0.6 n=7066   dif +5.3±0.8
-todos s3  Centro-Oeste  M   59.6±1.3 n=2142   H   54.9±0.7 n=3828   dif +4.6±1.2
+todos s3  Brasil        M 60.3 H 54.5
+todos s3  Norte         M   55.8±1.8 n=1297   H   51.9±1.1 n=1853   dif +3.9±1.8
+todos s3  Nordeste      M   59.8±1.5 n=2049   H   51.6±1.0 n=2575   dif +8.2±1.6
+todos s3  Sudeste       M   60.7±1.0 n=3745   H   54.9±0.7 n=5857   dif +5.7±1.0
+todos s3  Sul           M   61.6±0.9 n=3188   H   55.5±0.7 n=5080   dif +6.1±0.9
+todos s3  Centro-Oeste  M   59.2±1.4 n=1516   H   54.9±0.8 n=2630   dif +4.3±1.4
+todos s4  Brasil        M 60.6 H 56.2
+todos s4  Norte         M   59.7±3.1 n=348    H   53.8±2.1 n=710    dif +5.9±2.9
+todos s4  Nordeste      M   59.1±2.4 n=704    H   55.4±1.8 n=1127   dif +3.8±2.6
+todos s4  Sudeste       M   60.9±1.7 n=1478   H   56.2±1.2 n=2743   dif +4.6±1.6
+todos s4  Sul           M   61.2±1.6 n=975    H   58.0±1.1 n=1986   dif +3.1±1.7
+todos s4  Centro-Oeste  M   60.5±2.7 n=626    H   55.0±1.4 n=1198   dif +5.5±2.7
 zero  s0  Brasil        M 56.5 H 53.3
 zero  s0  Norte         M   53.5±1.7 n=967    H   50.9±1.2 n=1679   dif +2.6±1.9
 zero  s0  Nordeste      M   55.8±1.1 n=2494   H   50.6±0.8 n=3773   dif +5.2±1.2
@@ -41,12 +47,18 @@ zero  s2  Nordeste      M   57.0±1.8 n=649    H   52.9±1.1 n=1167   dif +4.1±
 zero  s2  Sudeste       M   57.1±1.3 n=1133   H   54.9±1.2 n=1686   dif +2.2±1.5
 zero  s2  Sul           M   57.5±1.1 n=912    H   54.6±1.3 n=1169   dif +2.8±1.6
 zero  s2  Centro-Oeste  M   55.6±1.6 n=439    H   52.3±1.3 n=751    dif +3.3±2.1
-zero  s3  Brasil        M 57.5 H 55.6
-zero  s3  Norte         M   54.1±2.8 n=289    H   53.3±2.0 n=454    dif +0.8±3.1
-zero  s3  Nordeste      M   56.3±1.9 n=486    H   55.0±1.7 n=708    dif +1.3±2.4
-zero  s3  Sudeste       M   57.8±1.4 n=1090   H   55.3±1.2 n=1720   dif +2.5±1.6
-zero  s3  Sul           M   58.9±1.2 n=884    H   57.0±1.3 n=1331   dif +1.9±1.6
-zero  s3  Centro-Oeste  M   56.1±2.0 n=417    H   55.7±1.5 n=738    dif +0.4±2.2
+zero  s3  Brasil        M 57.6 H 55.3
+zero  s3  Norte         M   52.7±3.1 n=224    H   53.2±2.3 n=332    dif -0.5±3.6
+zero  s3  Nordeste      M   56.2±2.0 n=371    H   55.0±1.9 n=506    dif +1.2±2.7
+zero  s3  Sudeste       M   58.1±1.6 n=733    H   54.8±1.3 n=1134   dif +3.2±1.9
+zero  s3  Sul           M   59.7±1.5 n=655    H   56.6±1.5 n=939    dif +3.1±2.0
+zero  s3  Centro-Oeste  M   54.8±2.1 n=296    H   56.2±1.5 n=501    dif -1.5±2.3
+zero  s4  Brasil        M 57.5 H 56.2
+zero  s4  Norte         M   60.1±4.8 n=65     H   53.8±3.2 n=122    dif +6.3±4.9
+zero  s4  Nordeste      M   56.7±4.1 n=115    H   55.0±2.7 n=202    dif +1.7±4.4
+zero  s4  Sudeste       M   57.4±2.7 n=357    H   56.2±2.0 n=586    dif +1.1±3.0
+zero  s4  Sul           M   56.7±2.4 n=229    H   58.3±1.8 n=392    dif -1.5±2.8
+zero  s4  Centro-Oeste  M   59.7±4.7 n=121    H   54.6±2.9 n=237    dif +5.1±5.6
 k14   s0  Brasil        M 62.8 H 53.7
 k14   s0  Norte         M   58.7±1.5 n=1514   H   49.8±1.1 n=1617   dif +8.9±1.5
 k14   s0  Nordeste      M   61.8±1.1 n=3317   H   49.0±0.9 n=3371   dif +12.8±1.1
@@ -65,12 +77,18 @@ k14   s2  Nordeste      M   65.0±2.0 n=712    H   52.6±1.6 n=951    dif +12.4�
 k14   s2  Sudeste       M   65.1±1.7 n=1280   H   54.8±1.4 n=1236   dif +10.3±2.0
 k14   s2  Sul           M   64.5±1.5 n=1219   H   54.9±1.3 n=941    dif +9.6±1.7
 k14   s2  Centro-Oeste  M   61.9±2.3 n=562    H   53.0±1.2 n=510    dif +8.9±2.6
-k14   s3  Brasil        M 64.9 H 57.5
-k14   s3  Norte         M   61.6±3.5 n=288    H   54.8±2.3 n=396    dif +6.7±4.3
-k14   s3  Nordeste      M   65.3±3.1 n=454    H   55.2±2.1 n=522    dif +10.1±3.2
-k14   s3  Sudeste       M   65.8±2.1 n=891    H   58.3±1.5 n=1298   dif +7.5±2.0
-k14   s3  Sul           M   65.0±1.7 n=865    H   58.8±1.3 n=1147   dif +6.3±1.8
-k14   s3  Centro-Oeste  M   61.6±2.7 n=411    H   55.4±1.6 n=614    dif +6.2±2.6
+k14   s3  Brasil        M 65.1 H 57.4
+k14   s3  Norte         M   61.8±4.0 n=241    H   55.2±2.8 n=281    dif +6.6±5.1
+k14   s3  Nordeste      M   65.4±3.7 n=332    H   54.2±2.3 n=348    dif +11.2±4.2
+k14   s3  Sudeste       M   66.2±2.3 n=642    H   58.4±1.7 n=904    dif +7.8±2.4
+k14   s3  Sul           M   65.3±1.9 n=651    H   58.0±1.6 n=808    dif +7.3±2.3
+k14   s3  Centro-Oeste  M   60.7±2.8 n=283    H   55.7±1.9 n=415    dif +5.1±3.1
+k14   s4  Brasil        M 64.4 H 57.8
+k14   s4  Norte         M   60.3±5.6 n=47     H   53.8±2.8 n=115    dif +6.5±6.2
+k14   s4  Nordeste      M   64.9±4.7 n=122    H   57.2±3.5 n=174    dif +7.7±5.7
+k14   s4  Sudeste       M   64.9±4.0 n=249    H   58.0±2.6 n=394    dif +6.9±3.7
+k14   s4  Sul           M   64.1±3.1 n=214    H   60.4±2.3 n=339    dif +3.7±3.2
+k14   s4  Centro-Oeste  M   63.3±5.3 n=128    H   54.8±2.8 n=199    dif +8.5±5.2
 k5    s0  Brasil        M 69.3 H 57.0
 k5    s0  Norte         M   65.4±2.1 n=974    H   50.7±1.5 n=1614   dif +14.7±2.4
 k5    s0  Nordeste      M   68.2±1.6 n=1987   H   51.3±0.9 n=3413   dif +17.0±1.6
@@ -89,9 +107,15 @@ k5    s2  Nordeste      M   68.6±2.5 n=427    H   55.3±1.8 n=986    dif +13.3�
 k5    s2  Sudeste       M   72.0±2.5 n=744    H   58.3±1.6 n=1221   dif +13.7±2.6
 k5    s2  Sul           M   69.0±2.0 n=822    H   59.1±1.7 n=927    dif +9.9±2.0
 k5    s2  Centro-Oeste  M   67.3±3.4 n=323    H   54.8±1.6 n=529    dif +12.5±3.4
-k5    s3  Brasil        M 71.3 H 62.4
-k5    s3  Norte         M   68.3±4.6 n=174    H   56.0±3.1 n=341    dif +12.4±5.1
-k5    s3  Nordeste      M   73.3±5.1 n=335    H   58.1±3.0 n=559    dif +15.2±4.8
-k5    s3  Sudeste       M   71.1±3.0 n=664    H   64.1±1.8 n=1154   dif +7.0±2.7
-k5    s3  Sul           M   70.6±2.3 n=547    H   63.0±1.6 n=1050   dif +7.7±2.3
-k5    s3  Centro-Oeste  M   72.1±4.2 n=278    H   61.8±2.0 n=611    dif +10.3±3.8
+k5    s3  Brasil        M 71.0 H 61.3
+k5    s3  Norte         M   67.7±5.6 n=128    H   53.9±3.2 n=246    dif +13.7±5.9
+k5    s3  Nordeste      M   74.5±6.2 n=244    H   54.1±3.3 n=386    dif +20.3±6.0
+k5    s3  Sudeste       M   70.5±3.5 n=466    H   64.3±2.3 n=770    dif +6.2±3.5
+k5    s3  Sul           M   70.0±2.5 n=412    H   61.2±1.8 n=742    dif +8.8±2.7
+k5    s3  Centro-Oeste  M   72.3±5.1 n=189    H   61.1±2.3 n=408    dif +11.2±4.8
+k5    s4  Brasil        M 72.1 H 64.6
+k5    s4  Norte         M   70.4±7.9 n=46     H   61.9±6.4 n=95     dif +8.5±10.2
+k5    s4  Nordeste      M   69.9±8.0 n=91     H   66.6±5.5 n=173    dif +3.3±9.3
+k5    s4  Sudeste       M   72.7±5.4 n=198    H   63.7±3.1 n=384    dif +9.0±5.2
+k5    s4  Sul           M   72.6±6.3 n=135    H   67.0±2.9 n=308    dif +5.6±6.7
+k5    s4  Centro-Oeste  M   71.8±6.9 n=89     H   63.2±3.3 n=203    dif +8.6±6.7

@@ -10,7 +10,7 @@ filho_qq = np.bincount(dom, weights=np.isin(cond, [4, 5, 6]))[dom] > 0
 OC = ocupado & (idade >= 14)
 FILHOS = {"todos": OC, "zero": OC & pais & ~filho_qq, "k14": OC & pais & filho14 & ~filho5, "k5": GRUPO}
 SALARIO = {"s0": np.ones(len(peso), bool), "s1": (renda > 0) & (renda <= 1518), "s2": (renda > 1518) & (renda <= 3036),
-           "s3": renda > 3036}  # acima de 7.590 sozinha teria so 46 pessoas em alguns grupos
+           "s3": (renda > 3036) & (renda <= 7590), "s4": renda > 7590}  # s4 tem poucas pessoas em alguns grupos: a pagina avisa
 saida = {}
 print("total de horas por semana ± margem de 95% (n = pessoas entrevistadas)")
 for g, a in FILHOS.items():
