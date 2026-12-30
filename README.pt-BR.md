@@ -36,6 +36,8 @@ Entre o Nordeste e o Sul, o total das mulheres não se distingue (1,5 ± 2,2 hor
 - **Contagem dupla.** Se tarefas e cuidado acontecessem sempre juntos, as diferenças seriam de 8,6 e 3,2.
 - **Grupos pequenos.** Em algumas faixas de salário e escolaridade, a amostra não basta para distinguir as duas regiões.
 
+No mapa da página dá para trocar a idade dos filhos e o salário da própria pessoa: são 16 grupos em cada região. O menor recorte tem 113 pessoas, e a página mostra a margem de erro de cada diferença. Todos os valores estão em [resultados/mapa.txt](resultados/mapa.txt).
+
 A página também compara mulheres e homens na mesma faixa de salário, atividade por atividade, e quanto cada um recebe por uma hora de trabalho.
 
 ## Dados e método

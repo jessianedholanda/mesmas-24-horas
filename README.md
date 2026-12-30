@@ -38,6 +38,8 @@ Between the Northeast and the South, women's totals cannot be told apart (1.5 ±
 - **Double counting.** If housework and care always happened at the same time, the gaps would be 8.6 and 3.2.
 - **Small groups.** Within some pay and schooling groups the samples are too small to tell the two regions apart.
 
+The map on the page lets you change the children's age and the person's own monthly pay, for 16 groups in each region. The smallest cell has 113 people, and the page shows the margin of error of each gap. All values are in [resultados/mapa.txt](resultados/mapa.txt).
+
 The page also compares women and men in the same salary range, activity by activity, and what each earns for one hour of work.
 
 ## Data and method
@@ -60,6 +62,7 @@ The page also compares women and men in the same salary range, activity by activ
 export PNADC=/path/PNADC_2025_visita5.txt LAYOUT=/path/input.txt
 python3 scripts/pagina.py            # averages, salary ranges, activities, couples
 python3 scripts/regioes.py           # regions, and the check against IBGE's tables
+python3 scripts/mapa.py              # the map: region by children and pay
 python3 scripts/testes_regioes.py    # tries to break the regional result
 python3 scripts/perfil_regioes.py    # Northeast and South with the same profile
 python3 scripts/valor_da_hora.py     # pay per hour
