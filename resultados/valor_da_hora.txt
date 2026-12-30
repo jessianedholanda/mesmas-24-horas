@@ -1,0 +1,4 @@
+por mes 80 | por hora 90
+mulheres entre quem trabalha 43.3 | entre diretores e gerentes 39.9 | hora delas nesses cargos 74
+superior completo: mulheres 30.7 homens 19.3
+com perfil igualado: 82.8 para cada 100 dele; margem em pontos de log 1.0; n=161372

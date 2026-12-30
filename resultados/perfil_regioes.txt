@@ -1,0 +1,11 @@
+sem ajuste                  total  Nordeste menos Sul: mulheres -1.5±2.2 homens -9.6±1.6 contraste +8.1±2.2
+sem ajuste                  casa   Nordeste menos Sul: mulheres +1.7±2.1 homens -6.1±1.3 contraste +7.8±2.1
+idade, filhos, urbano       total  Nordeste menos Sul: mulheres -1.4±2.3 homens -8.7±1.7 contraste +7.3±2.2
+idade, filhos, urbano       casa   Nordeste menos Sul: mulheres +1.7±2.1 homens -5.6±1.4 contraste +7.3±2.1
++ escolaridade e cor        total  Nordeste menos Sul: mulheres -0.2±2.4 homens -7.3±1.7 contraste +7.0±2.5
++ escolaridade e cor        casa   Nordeste menos Sul: mulheres +1.7±2.3 homens -4.6±1.4 contraste +6.3±2.3
++ salario                   total  Nordeste menos Sul: mulheres +0.6±2.6 homens -5.1±1.8 contraste +5.7±2.6
++ salario                   casa   Nordeste menos Sul: mulheres -0.7±2.4 homens -4.2±1.5 contraste +3.5±2.4
++ ocupacao e vinculo        total  Nordeste menos Sul: mulheres +0.8±2.7 homens -5.1±1.8 contraste +5.9±2.6
++ ocupacao e vinculo        casa   Nordeste menos Sul: mulheres -1.1±2.4 homens -4.5±1.5 contraste +3.4±2.5
++ jornada (so para casa)    casa   Nordeste menos Sul: mulheres -0.8±2.4 homens -4.8±1.5 contraste +4.0±2.5

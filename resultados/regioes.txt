@@ -1,0 +1,50 @@
+registros 373974 | ocupados 14+ 164977 | grupo 18908
+
+== Conferencia com o SIDRA (14 anos ou mais, so quem fez; homens / mulheres)
+10563 tarefas e cuidado | Norte 11.6 / 24.1 | Nordeste 12.0 / 26.4 | Sudeste 13.5 / 24.9 | Sul 14.2 / 24.6 | Centro-Oeste 11.7 / 22.9
+10553 tarefas | Norte 9.8 / 18.5 | Nordeste 10.2 / 20.7 | Sudeste 11.3 / 19.7 | Sul 11.9 / 19.6 | Centro-Oeste 9.8 / 17.8
+10545 cuidado | Norte 8.9 / 14.9 | Nordeste 10.1 / 16.6 | Sudeste 11.8 / 17.5 | Sul 11.4 / 16.5 | Centro-Oeste 10.0 / 15.2
+
+== Filho de ate 5 anos
+Norte        M n=   974 trabalho 31.6±1.3 tarefas 19.2±1.3 cuidado 14.6±1.3 total 65.4±2.1
+Norte        H n=  1614 trabalho 38.6±1.0 tarefas 6.8±0.6 cuidado 5.2±0.6 total 50.7±1.5
+             diferenca trabalho -7.0±1.7 tarefas +12.4±1.3 cuidado +9.4±1.1 total +14.7±2.4
+Nordeste     M n=  1987 trabalho 32.3±0.9 tarefas 20.5±0.8 cuidado 15.4±0.9 total 68.2±1.6
+Nordeste     H n=  3413 trabalho 39.2±0.6 tarefas 6.3±0.5 cuidado 5.7±0.4 total 51.3±0.9
+             diferenca trabalho -6.9±1.0 tarefas +14.2±0.9 cuidado +9.7±0.9 total +17.0±1.6
+Sudeste      M n=  2043 trabalho 36.1±0.8 tarefas 19.3±0.9 cuidado 15.0±1.0 total 70.5±1.6
+Sudeste      H n=  2881 trabalho 43.2±0.6 tarefas 9.0±0.5 cuidado 7.7±0.6 total 59.9±1.0
+             diferenca trabalho -7.0±0.9 tarefas +10.3±0.8 cuidado +7.3±0.9 total +10.5±1.5
+Sul          M n=  1704 trabalho 35.5±0.9 tarefas 19.7±0.8 cuidado 14.6±1.0 total 69.7±1.6
+Sul          H n=  2152 trabalho 42.6±0.6 tarefas 10.2±0.6 cuidado 8.0±0.7 total 60.8±1.2
+             diferenca trabalho -7.1±0.9 tarefas +9.5±0.8 cuidado +6.6±0.8 total +8.9±1.3
+Centro-Oeste M n=   887 trabalho 34.2±1.2 tarefas 19.3±1.2 cuidado 15.5±1.6 total 69.0±2.5
+Centro-Oeste H n=  1253 trabalho 43.3±0.7 tarefas 7.5±0.6 cuidado 6.8±0.8 total 57.5±1.2
+             diferenca trabalho -9.1±1.4 tarefas +11.8±1.2 cuidado +8.8±1.3 total +11.5±2.3
+Nordeste menos Sul
+  trabalho  mulheres -3.2±1.3 homens -3.5±0.8 na diferenca +0.2±1.3
+  tarefas   mulheres +0.9±1.2 homens -3.8±0.7 na diferenca +4.7±1.2
+  cuidado   mulheres +0.8±1.4 homens -2.3±0.8 na diferenca +3.1±1.3
+  total     mulheres -1.5±2.2 homens -9.6±1.6 na diferenca +8.1±2.2
+
+== Todos que trabalham
+Norte        M n=  8568 trabalho 33.8±0.4 tarefas 16.2±0.7 cuidado 4.5±0.3 total 54.6±0.9
+Norte        H n= 12718 trabalho 38.1±0.4 tarefas 7.3±0.4 cuidado 1.7±0.1 total 47.1±0.6
+             diferenca trabalho -4.3±0.5 tarefas +8.9±0.6 cuidado +2.8±0.3 total +7.4±0.8
+Nordeste     M n= 19235 trabalho 33.8±0.3 tarefas 17.6±0.3 cuidado 4.8±0.2 total 56.2±0.5
+Nordeste     H n= 26672 trabalho 38.0±0.2 tarefas 6.8±0.2 cuidado 1.6±0.1 total 46.4±0.4
+             diferenca trabalho -4.3±0.3 tarefas +10.9±0.3 cuidado +3.2±0.2 total +9.8±0.5
+Sudeste      M n= 20762 trabalho 36.8±0.3 tarefas 16.6±0.4 cuidado 4.4±0.2 total 57.8±0.6
+Sudeste      H n= 26145 trabalho 41.0±0.2 tarefas 8.5±0.2 cuidado 2.0±0.1 total 51.5±0.4
+             diferenca trabalho -4.1±0.3 tarefas +8.1±0.4 cuidado +2.4±0.2 total +6.4±0.5
+Sul          M n= 14648 trabalho 37.0±0.3 tarefas 17.0±0.4 cuidado 4.5±0.2 total 58.4±0.6
+Sul          H n= 17931 trabalho 41.1±0.3 tarefas 9.4±0.3 cuidado 2.2±0.2 total 52.6±0.4
+             diferenca trabalho -4.1±0.3 tarefas +7.6±0.3 cuidado +2.3±0.2 total +5.8±0.5
+Centro-Oeste M n=  7934 trabalho 36.8±0.4 tarefas 15.4±0.5 cuidado 4.3±0.4 total 56.6±0.8
+Centro-Oeste H n= 10364 trabalho 41.6±0.3 tarefas 7.5±0.2 cuidado 1.8±0.2 total 50.9±0.5
+             diferenca trabalho -4.8±0.5 tarefas +7.9±0.4 cuidado +2.5±0.3 total +5.7±0.7
+Nordeste menos Sul
+  trabalho  mulheres -3.2±0.4 homens -3.1±0.3 na diferenca -0.1±0.4
+  tarefas   mulheres +0.6±0.5 homens -2.6±0.4 na diferenca +3.2±0.5
+  cuidado   mulheres +0.4±0.3 homens -0.5±0.2 na diferenca +0.9±0.3
+  total     mulheres -2.2±0.8 homens -6.2±0.6 na diferenca +4.0±0.7

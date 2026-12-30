@@ -1,0 +1,26 @@
+Horas por semana: trabalho, tarefas, cuidado, tarefas+cuidado, total
+todos que trabalham          M 36.0 16.8 4.5 21.3 57.2 H 40.1 8.0 1.9 10.0 50.1 | dif total +7.2±0.3 n 164977
+filho de ate 5               M 34.7 19.6 15.1 34.7 69.3 H 41.7 8.2 7.0 15.2 57.0 | dif total +12.4±0.8 n 18908
+filho mais novo de 6 a 14    M 36.4 19.1 7.3 26.4 62.8 H 41.9 8.1 3.7 11.8 53.7 | dif total +9.2±0.6 n 23544
+sem filhos em casa           M 38.7 17.0 0.8 17.8 56.5 H 41.2 11.7 0.4 12.1 53.3 | dif total +3.2±0.6 n 23407
+ate 1518                     M 31.0 18.1 4.7 22.8 53.7 H 35.4 6.8 1.3 8.1 43.5 | dif total +10.3±0.5 n 60410
+1519 a 3036                  M 39.0 15.8 4.0 19.8 58.8 H 41.5 8.0 1.7 9.7 51.2 | dif total +7.6±0.4 n 59307
+3037 a 7590                  M 39.3 16.3 4.7 21.0 60.3 H 42.8 9.3 2.4 11.7 54.5 | dif total +5.8±0.6 n 29790
+mais de 7590                 M 40.8 14.3 5.5 19.8 60.6 H 43.6 9.3 3.3 12.6 56.2 | dif total +4.4±1.0 n 11895
+ate 1518, 40 a 44 h          M 41.5 15.3 3.3 18.6 60.0 H 41.4 5.9 1.0 6.9 48.3 | dif total +11.7±0.5 n 24706
+salario medio 3415 mediano 2000.0
+homens / mulheres: fez algo em casa 76.2 91.6 | 14 h ou mais 26.0 58.3
+ate 1518 / mais de 7590: manual ou elementar 56.9 9.7 | empregada, diarista, baba 2.7 45.4
+carteira assinada, setor privado: horas 41.4
+casais 33165 ela soma mais 60.4 ele 31.1 empate 8.5
+
+Tarefas e cuidado por atividade (mulheres / homens)
+cozinhar e lavar louca            ate 1518: 7.1 / 2.0  1519 a 3036: 5.9 / 2.4  3037 a 7590: 6.0 / 2.9  mais de 7590: 5.2 / 2.8
+limpar e arrumar                  ate 1518: 5.0 / 1.6  1519 a 3036: 4.2 / 1.9  3037 a 7590: 4.1 / 2.1  mais de 7590: 3.1 / 1.8
+roupa                             ate 1518: 3.4 / 0.8  1519 a 3036: 3.0 / 1.0  3037 a 7590: 2.9 / 1.2  mais de 7590: 2.3 / 1.1
+compras e contas                  ate 1518: 1.4 / 1.2  1519 a 3036: 1.5 / 1.4  3037 a 7590: 1.9 / 1.7  mais de 7590: 2.1 / 2.0
+animais e consertos               ate 1518: 1.0 / 1.0  1519 a 3036: 1.1 / 1.2  3037 a 7590: 1.3 / 1.5  mais de 7590: 1.5 / 1.4
+banho, comida, brincar, dormir    ate 1518: 2.8 / 0.8  1519 a 3036: 2.4 / 1.0  3037 a 7590: 2.7 / 1.4  mais de 7590: 3.0 / 1.8
+escola, medico, parque            ate 1518: 0.8 / 0.3  1519 a 3036: 0.8 / 0.4  3037 a 7590: 1.0 / 0.6  mais de 7590: 1.3 / 0.8
+licao e atividades da escola      ate 1518: 0.6 / 0.1  1519 a 3036: 0.6 / 0.2  3037 a 7590: 0.7 / 0.3  mais de 7590: 0.8 / 0.4
+parentes de outra casa            ate 1518: 0.7 / 0.2  1519 a 3036: 0.4 / 0.2  3037 a 7590: 0.5 / 0.2  mais de 7590: 0.6 / 0.3

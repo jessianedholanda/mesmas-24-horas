@@ -17,6 +17,25 @@ A página mostra para onde vão essas horas, com mulheres e homens lado a lado.
 
 As três primeiras linhas são de responsáveis pelo domicílio e cônjuges de 25 a 49 anos. Margens com 95% de confiança. As diferenças usam os números sem arredondar.
 
+### Por região
+
+Quem trabalha e tem filho de até 5 anos:
+
+| Região | Mulheres | Homens | Diferença |
+|---|---|---|---|
+| Nordeste | 68,2 | 51,3 | 17,0 ± 1,6 |
+| Norte | 65,4 | 50,7 | 14,7 ± 2,4 |
+| Centro-Oeste | 69,0 | 57,5 | 11,5 ± 2,3 |
+| Sudeste | 70,5 | 59,9 | 10,5 ± 1,5 |
+| Sul | 69,7 | 60,8 | 8,9 ± 1,3 |
+
+Entre o Nordeste e o Sul, o total das mulheres não se distingue (1,5 ± 2,2 horas). O dos homens difere em 9,6 ± 1,6. Ainda não sabemos por quê. O que verificamos, em [resultados/testes_regioes.txt](resultados/testes_regioes.txt) e [resultados/perfil_regioes.txt](resultados/perfil_regioes.txt):
+
+- **Quem está na amostra.** 44% dessas mulheres têm trabalho no Nordeste e 67% no Sul. A tabela só cobre quem tem. Entre casais em que os dois trabalham, a diferença é de 12,5 no Nordeste e 6,7 no Sul.
+- **Perfil.** Igualando idade, filhos, área urbana ou rural, escolaridade, cor ou raça, salário e ocupação, a distância entre os homens cai de 9,6 para 5,1 horas. Não some.
+- **Contagem dupla.** Se tarefas e cuidado acontecessem sempre juntos, as diferenças seriam de 8,6 e 3,2.
+- **Grupos pequenos.** Em algumas faixas de salário e escolaridade, a amostra não basta para distinguir as duas regiões.
+
 A página também compara mulheres e homens na mesma faixa de salário, atividade por atividade, e quanto cada um recebe por uma hora de trabalho.
 
 ## Dados e método
@@ -28,6 +47,12 @@ A página também compara mulheres e homens na mesma faixa de salário, atividad
 - **Cuidado** segue a regra do IBGE: só conta a dedicação direta, não olhar a criança enquanto se faz outra coisa.
 - **As margens de erro** usam os 200 pesos replicados da pesquisa.
 - **O valor da hora** (R$ 83 para ela, R$ 100 para ele) vem de uma regressão que compara pessoas com idade, escolaridade, cor ou raça, estado, área urbana ou rural, ocupação, setor, tipo de vínculo e horas parecidos. Sem esse ajuste, são R$ 90. Isso não prova discriminação nem uma causa única.
+
+## Confira você
+
+Os [códigos](scripts) refazem os números da página a partir do arquivo bruto do IBGE, e os [resultados](resultados) mostram o que obtivemos. O passo a passo está no [README em inglês](README.md#check-it-yourself). `regioes.py` também refaz as médias regionais do próprio IBGE: os 30 valores batem com as tabelas [10563](https://sidra.ibge.gov.br/tabela/10563), [10553](https://sidra.ibge.gov.br/tabela/10553) e [10545](https://sidra.ibge.gov.br/tabela/10545) na casa decimal publicada.
+
+O código foi escrito e executado por uma IA (Claude, Opus 5.6). Nenhuma pessoa independente refez os resultados ainda.
 
 ## Limites
 

@@ -19,6 +19,25 @@ This page shows where those hours go, for women and men side by side.
 
 The first three rows cover heads of household and their partners aged 25 to 49. Margins are at 95% confidence. Gaps use unrounded numbers.
 
+### Region by region
+
+Working people with a child aged up to 5:
+
+| Region | Women | Men | Gap |
+|---|---|---|---|
+| Northeast | 68.2 | 51.3 | 17.0 ± 1.6 |
+| North | 65.4 | 50.7 | 14.7 ± 2.4 |
+| Center-West | 69.0 | 57.5 | 11.5 ± 2.3 |
+| Southeast | 70.5 | 59.9 | 10.5 ± 1.5 |
+| South | 69.7 | 60.8 | 8.9 ± 1.3 |
+
+Between the Northeast and the South, women's totals cannot be told apart (1.5 ± 2.2 hours). Men's differ by 9.6 ± 1.6. We do not know why yet. What we checked, in [resultados/testes_regioes.txt](resultados/testes_regioes.txt) and [resultados/perfil_regioes.txt](resultados/perfil_regioes.txt):
+
+- **Who is in the sample.** 44% of these women have a job in the Northeast and 67% in the South. The table only covers those who do. Among couples where both work, the gap is 12.5 in the Northeast and 6.7 in the South.
+- **Profile.** With age, children, urban or rural area, schooling, race, pay and occupation held equal, the distance between men falls from 9.6 to 5.1 hours. It does not disappear.
+- **Double counting.** If housework and care always happened at the same time, the gaps would be 8.6 and 3.2.
+- **Small groups.** Within some pay and schooling groups the samples are too small to tell the two regions apart.
+
 The page also compares women and men in the same salary range, activity by activity, and what each earns for one hour of work.
 
 ## Data and method
@@ -30,6 +49,25 @@ The page also compares women and men in the same salary range, activity by activ
 - **Care** follows IBGE's rule: only direct dedication counts, not watching a child while doing something else.
 - **Margins of error** use the survey's 200 replicate weights.
 - **Pay per hour** (R$ 83 for her, R$ 100 for him) comes from a regression that compares people with similar age, schooling, race, state, urban or rural area, occupation, sector, type of job and hours. Without that adjustment the figure is R$ 90. It does not prove discrimination or a single cause.
+
+## Check it yourself
+
+1. Download `PNADC_2025_visita5_20261216.zip` from the link above and the SAS input file from IBGE's documentation folder.
+2. Install `numpy` and `scipy`.
+3. Run each script in [scripts](scripts):
+
+```
+export PNADC=/path/PNADC_2025_visita5.txt LAYOUT=/path/input.txt
+python3 scripts/pagina.py            # averages, salary ranges, activities, couples
+python3 scripts/regioes.py           # regions, and the check against IBGE's tables
+python3 scripts/testes_regioes.py    # tries to break the regional result
+python3 scripts/perfil_regioes.py    # Northeast and South with the same profile
+python3 scripts/valor_da_hora.py     # pay per hour
+```
+
+What we got is in [resultados](resultados). `regioes.py` also rebuilds IBGE's own regional averages: all 30 values match tables [10563](https://sidra.ibge.gov.br/tabela/10563), [10553](https://sidra.ibge.gov.br/tabela/10553) and [10545](https://sidra.ibge.gov.br/tabela/10545) to the published decimal.
+
+The code was written and run by an AI (Claude, Opus 5.6). No independent person has reproduced the results yet. If you do, please open an issue, above all if yours differ.
 
 ## Limits
 
